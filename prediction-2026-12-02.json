@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-02",
+  "created_at": "2026-12-02T11:35:41",
+  "lotteries": {
+    "fc3d": {
+      "name": "中国福利彩票 3D",
+      "source": "https://touch.17500.cn/award/history/lotid/3d.html",
+      "history_count": 220,
+      "latest_issue": "2026321",
+      "latest_date": "2026-12-01",
+      "latest_number": "089",
+      "weights": {
+        "frequency": 0.34,
+        "recency": 0.28,
+        "omission": 0.22,
+        "transition": 0.16
+      },
+      "trend_summary": {
+        "recent_window": 30,
+        "sum_avg": 12.23,
+        "sum_last": 17,
+        "span_avg": 5.4,
+        "span_last": 9,
+        "most_common_odd_count": 1,
+        "most_common_big_count": 1,
+        "hot_sum_tails": [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      "pre_draw_signals": {
+        "source": "https://www.17500.cn/",
+        "issue_hint": "321",
+        "draw_number": "322",
+        "machine_number": "471",
+        "test_number": "540",
+        "focus_number": "407"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "number": "382",
+          "score": -6.588252,
+          "sum": 13,
+          "span": 6
+        },
+        {
+          "rank": 2,
+          "number": "381",
+          "score": -6.786681,
+          "sum": 12,
+          "span": 7
+        },
+        {
+          "rank": 3,
+          "number": "832",
+          "score": -6.814959,
+          "sum": 13,
+          "span": 6
+        },
+        {
+          "rank": 4,
+          "number": "932",
+          "score": -6.955367,
+          "sum": 14,
+          "span": 7
+        },
+        {
+          "rank": 5,
+          "number": "881",
+          "score": -6.977065,
+          "sum": 17,
+          "span": 7
+        },
+        {
+          "rank": 6,
+          "number": "982",
+          "score": -6.998807,
+          "sum": 19,
+          "span": 7
+        },
+        {
+          "rank": 7,
+          "number": "981",
+          "score": -7.052474,
+          "sum": 18,
+          "span": 8
+        },
+        {
+          "rank": 8,
+          "number": "831",
+          "score": -7.060248,
+          "sum": 12,
+          "span": 7
+        },
+        {
+          "rank": 9,
+          "number": "922",
+          "score": -7.069399,
+          "sum": 13,
+          "span": 7
+        },
+        {
+          "rank": 10,
+          "number": "861",
+          "score": -7.076916,
+          "sum": 15,
+          "span": 7
+        }
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "number": "382",
+          "score": -6.588252,
+          "sum": 13,
+          "span": 6
+        },
+        {
+          "rank": 2,
+          "number": "381",
+          "score": -6.786681,
+          "sum": 12,
+          "span": 7
+        },
+        {
+          "rank": 3,
+          "number": "832",
+          "score": -6.814959,
+          "sum": 13,
+          "span": 6
+        }
+      ],
+      "note": "随机开奖不可预测，本结果仅用于统计记录和复盘。"
+    },
+    "pls": {
+      "name": "中国体育彩票 排列三",
+      "source": "https://touch.17500.cn/award/history/lotid/pl3.html",
+      "history_count": 220,
+      "latest_issue": "2026321",
+      "latest_date": "2026-12-01",
+      "latest_number": "493",
+      "weights": {
+        "frequency": 0.34,
+        "recency": 0.28,
+        "omission": 0.22,
+        "transition": 0.16
+      },
+      "trend_summary": {
+        "recent_window": 30,
+        "sum_avg": 12.5,
+        "sum_last": 16,
+        "span_avg": 5.07,
+        "span_last": 6,
+        "most_common_odd_count": 1,
+        "most_common_big_count": 1,
+        "hot_sum_tails": [
+          [
+            1,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            4
+          ]
+        ]
+      },
+      "pre_draw_signals": {
+        "source": "https://www.17500.cn/",
+        "issue_hint": "321",
+        "draw_number": "322",
+        "machine_number": "471",
+        "test_number": "540",
+        "focus_number": "407"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "number": "261",
+          "score": -6.525796,
+          "sum": 9,
+          "span": 5
+        },
+        {
+          "rank": 2,
+          "number": "271",
+          "score": -6.60395,
+          "sum": 10,
+          "span": 6
+        },
+        {
+          "rank": 3,
+          "number": "561",
+          "score": -6.643361,
+          "sum": 12,
+          "span": 5
+        },
+        {
+          "rank": 4,
+          "number": "273",
+          "score": -6.781564,
+          "sum": 12,
+          "span": 5
+        },
+        {
+          "rank": 5,
+          "number": "272",
+          "score": -6.786883,
+          "sum": 11,
+          "span": 5
+        },
+        {
+          "rank": 6,
+          "number": "265",
+          "score": -6.826164,
+          "sum": 13,
+          "span": 4
+        },
+        {
+          "rank": 7,
+          "number": "263",
+          "score": -6.865817,
+          "sum": 11,
+          "span": 4
+        },
+        {
+          "rank": 8,
+          "number": "560",
+          "score": -6.903414,
+          "sum": 11,
+          "span": 6
+        },
+        {
+          "rank": 9,
+          "number": "262",
+          "score": -6.922586,
+          "sum": 10,
+          "span": 4
+        },
+        {
+          "rank": 10,
+          "number": "267",
+          "score": -6.945009,
+          "sum": 15,
+          "span": 5
+        }
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "number": "261",
+          "score": -6.525796,
+          "sum": 9,
+          "span": 5
+        },
+        {
+          "rank": 2,
+          "number": "271",
+          "score": -6.60395,
+          "sum": 10,
+          "span": 6
+        },
+        {
+          "rank": 3,
+          "number": "561",
+          "score": -6.643361,
+          "sum": 12,
+          "span": 5
+        }
+      ],
+      "note": "随机开奖不可预测，本结果仅用于统计记录和复盘。"
+    },
+    "plw": {
+      "name": "中国体育彩票 排列五",
+      "source": "https://touch.17500.cn/award/history/lotid/pl5.html",
+      "history_count": 220,
+      "latest_issue": "2026321",
+      "latest_date": "2026-12-01",
+      "latest_number": "49367",
+      "weights": {
+        "frequency": 0.34,
+        "recency": 0.28,
+        "omission": 0.22,
+        "transition": 0.16
+      },
+      "trend_summary": {
+        "recent_window": 30,
+        "sum_avg": 21.9,
+        "sum_last": 29,
+        "span_avg": 6.8,
+        "span_last": 6,
+        "most_common_odd_count": 3,
+        "most_common_big_count": 2,
+        "hot_sum_tails": [
+          [
+            5,
+            6
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            9,
+            4
+          ]
+        ]
+      },
+      "pre_draw_signals": {
+        "source": "https://www.17500.cn/",
+        "issue_hint": "321",
+        "machine_number": "47132",
+        "test_number": "54032",
+        "focus_number": "40732"
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "number": "96241",
+          "score": -9.673986,
+          "sum": 22,
+          "span": 8
+        },
+        {
+          "rank": 2,
+          "number": "26147",
+          "score": -9.737633,
+          "sum": 20,
+          "span": 6
+        },
+        {
+          "rank": 3,
+          "number": "27541",
+          "score": -9.745627,
+          "sum": 19,
+          "span": 6
+        },
+        {
+          "rank": 4,
+          "number": "26941",
+          "score": -9.748022,
+          "sum": 22,
+          "span": 8
+        },
+        {
+          "rank": 5,
+          "number": "57241",
+          "score": -9.864542,
+          "sum": 19,
+          "span": 6
+        },
+        {
+          "rank": 6,
+          "number": "27145",
+          "score": -9.883048,
+          "sum": 19,
+          "span": 6
+        },
+        {
+          "rank": 7,
+          "number": "26540",
+          "score": -9.892437,
+          "sum": 17,
+          "span": 6
+        },
+        {
+          "rank": 8,
+          "number": "96143",
+          "score": -9.923599,
+          "sum": 23,
+          "span": 8
+        },
+        {
+          "rank": 9,
+          "number": "97243",
+          "score": -9.956806,
+          "sum": 25,
+          "span": 7
+        },
+        {
+          "rank": 10,
+          "number": "56240",
+          "score": -9.985535,
+          "sum": 17,
+          "span": 6
+        }
+      ],
+      "top3": [
+        {
+          "rank": 2,
+          "number": "26147",
+          "score": -9.737633,
+          "sum": 20,
+          "span": 6
+        },
+        {
+          "rank": 6,
+          "number": "27145",
+          "score": -9.883048,
+          "sum": 19,
+          "span": 6
+        },
+        {
+          "rank": 1,
+          "number": "96241",
+          "score": -9.673986,
+          "sum": 22,
+          "span": 8
+        }
+      ],
+      "note": "随机开奖不可预测，本结果仅用于统计记录和复盘。"
+    }
+  }
+}
