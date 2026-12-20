@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "created_at": "2026-12-20T06:20:43",
+  "created_at": "2026-12-20T09:12:55",
   "lotteries": {
     "fc3d": {
       "name": "中国福利彩票 3D",
@@ -41,8 +41,8 @@
       "pre_draw_signals": {
         "source": "https://www.17500.cn/",
         "issue_hint": "339",
-        "draw_number": "339",
-        "machine_number": "762",
+        "draw_number": "340",
+        "machine_number": "364",
         "test_number": "001",
         "focus_number": "143"
       },
@@ -50,7 +50,7 @@
         {
           "rank": 1,
           "number": "922",
-          "score": -6.139934,
+          "score": -6.214454,
           "sum": 13,
           "span": 7
         },
@@ -64,51 +64,51 @@
         {
           "rank": 3,
           "number": "982",
-          "score": -6.38888,
+          "score": -6.4634,
           "sum": 19,
           "span": 7
         },
         {
           "rank": 4,
           "number": "925",
-          "score": -6.516989,
+          "score": -6.533189,
           "sum": 16,
           "span": 7
         },
         {
           "rank": 5,
           "number": "952",
-          "score": -6.569359,
+          "score": -6.643879,
           "sum": 16,
           "span": 7
         },
         {
           "rank": 6,
-          "number": "832",
-          "score": -6.626208,
-          "sum": 13,
-          "span": 6
-        },
-        {
-          "rank": 7,
           "number": "805",
           "score": -6.644143,
           "sum": 13,
           "span": 8
         },
         {
+          "rank": 7,
+          "number": "832",
+          "score": -6.684528,
+          "sum": 13,
+          "span": 6
+        },
+        {
           "rank": 8,
           "number": "932",
-          "score": -6.650295,
+          "score": -6.708615,
           "sum": 14,
           "span": 7
         },
         {
           "rank": 9,
-          "number": "902",
-          "score": -6.810168,
-          "sum": 11,
-          "span": 9
+          "number": "385",
+          "score": -6.765437,
+          "sum": 16,
+          "span": 5
         },
         {
           "rank": 10,
@@ -122,7 +122,7 @@
         {
           "rank": 1,
           "number": "922",
-          "score": -6.139934,
+          "score": -6.214454,
           "sum": 13,
           "span": 7
         },
@@ -136,7 +136,7 @@
         {
           "rank": 3,
           "number": "982",
-          "score": -6.38888,
+          "score": -6.4634,
           "sum": 19,
           "span": 7
         }
@@ -182,8 +182,8 @@
       "pre_draw_signals": {
         "source": "https://www.17500.cn/",
         "issue_hint": "339",
-        "draw_number": "339",
-        "machine_number": "762",
+        "draw_number": "340",
+        "machine_number": "364",
         "test_number": "001",
         "focus_number": "143"
       },
@@ -198,65 +198,65 @@
         {
           "rank": 2,
           "number": "163",
-          "score": -6.748308,
+          "score": -6.732108,
           "sum": 10,
           "span": 5
         },
         {
           "rank": 3,
-          "number": "162",
-          "score": -6.755604,
-          "sum": 9,
-          "span": 5
-        },
-        {
-          "rank": 4,
           "number": "167",
-          "score": -6.797621,
+          "score": -6.813821,
           "sum": 14,
           "span": 6
         },
         {
-          "rank": 5,
+          "rank": 4,
           "number": "165",
           "score": -6.824282,
           "sum": 12,
           "span": 5
         },
         {
+          "rank": 5,
+          "number": "162",
+          "score": -6.830124,
+          "sum": 9,
+          "span": 5
+        },
+        {
           "rank": 6,
           "number": "176",
-          "score": -6.829424,
+          "score": -6.845624,
           "sum": 14,
           "span": 6
         },
         {
           "rank": 7,
-          "number": "172",
-          "score": -6.927331,
-          "sum": 10,
-          "span": 6
-        },
-        {
-          "rank": 8,
           "number": "164",
-          "score": -7.009086,
+          "score": -6.934566,
           "sum": 11,
           "span": 5
         },
         {
-          "rank": 9,
-          "number": "562",
-          "score": -7.037909,
-          "sum": 13,
-          "span": 4
+          "rank": 8,
+          "number": "172",
+          "score": -7.018051,
+          "sum": 10,
+          "span": 6
         },
         {
-          "rank": 10,
+          "rank": 9,
           "number": "560",
           "score": -7.047842,
           "sum": 11,
           "span": 6
+        },
+        {
+          "rank": 10,
+          "number": "562",
+          "score": -7.112429,
+          "sum": 13,
+          "span": 4
         }
       ],
       "top3": [
@@ -270,16 +270,16 @@
         {
           "rank": 2,
           "number": "163",
-          "score": -6.748308,
+          "score": -6.732108,
           "sum": 10,
           "span": 5
         },
         {
           "rank": 3,
-          "number": "162",
-          "score": -6.755604,
-          "sum": 9,
-          "span": 5
+          "number": "167",
+          "score": -6.813821,
+          "sum": 14,
+          "span": 6
         }
       ],
       "note": "随机开奖不可预测，本结果仅用于统计记录和复盘。"
@@ -323,7 +323,7 @@
       "pre_draw_signals": {
         "source": "https://www.17500.cn/",
         "issue_hint": "339",
-        "machine_number": "76233",
+        "machine_number": "36433",
         "test_number": "00133",
         "focus_number": "14334"
       },
@@ -345,23 +345,23 @@
         {
           "rank": 3,
           "number": "96243",
-          "score": -9.878743,
+          "score": -9.937063,
           "sum": 24,
           "span": 7
         },
         {
           "rank": 4,
-          "number": "16273",
-          "score": -9.884984,
-          "sum": 19,
-          "span": 6
+          "number": "16941",
+          "score": -9.965219,
+          "sum": 21,
+          "span": 8
         },
         {
           "rank": 5,
-          "number": "16941",
-          "score": -9.981419,
-          "sum": 21,
-          "span": 8
+          "number": "16273",
+          "score": -9.975704,
+          "sum": 19,
+          "span": 6
         },
         {
           "rank": 6,
@@ -372,29 +372,29 @@
         },
         {
           "rank": 7,
-          "number": "17263",
-          "score": -10.162794,
-          "sum": 19,
-          "span": 6
-        },
-        {
-          "rank": 8,
           "number": "16347",
           "score": -10.176131,
           "sum": 21,
           "span": 6
         },
         {
-          "rank": 9,
+          "rank": 8,
           "number": "57043",
           "score": -10.192182,
           "sum": 19,
           "span": 7
         },
         {
+          "rank": 9,
+          "number": "06643",
+          "score": -10.205191,
+          "sum": 19,
+          "span": 6
+        },
+        {
           "rank": 10,
           "number": "16671",
-          "score": -10.211625,
+          "score": -10.227825,
           "sum": 21,
           "span": 6
         }
@@ -403,22 +403,22 @@
         {
           "rank": 10,
           "number": "16671",
-          "score": -10.211625,
+          "score": -10.227825,
           "sum": 21,
           "span": 6
         },
         {
-          "rank": 8,
+          "rank": 7,
           "number": "16347",
           "score": -10.176131,
           "sum": 21,
           "span": 6
         },
         {
-          "rank": 4,
-          "number": "16273",
-          "score": -9.884984,
-          "sum": 19,
+          "rank": 1,
+          "number": "16743",
+          "score": -9.650459,
+          "sum": 21,
           "span": 6
         }
       ],
