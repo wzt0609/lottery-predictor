@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-10-25",
-    "lottery": "pls",
-    "actual": "258",
-    "best_hits": 2,
-    "exact_rank": null
-  },
-  {
-    "date": "2026-10-25",
-    "lottery": "plw",
-    "actual": "25845",
-    "best_hits": 3,
-    "exact_rank": null
-  },
-  {
-    "date": "2026-10-27",
-    "lottery": "fc3d",
-    "actual": "932",
-    "best_hits": 1,
-    "exact_rank": null
-  },
-  {
     "date": "2026-10-27",
     "lottery": "pls",
     "actual": "613",
@@ -347,6 +326,27 @@
     "lottery": "plw",
     "actual": "85734",
     "best_hits": 2,
+    "exact_rank": null
+  },
+  {
+    "date": "2026-12-26",
+    "lottery": "fc3d",
+    "actual": "353",
+    "best_hits": 2,
+    "exact_rank": null
+  },
+  {
+    "date": "2026-12-26",
+    "lottery": "pls",
+    "actual": "204",
+    "best_hits": 2,
+    "exact_rank": null
+  },
+  {
+    "date": "2026-12-26",
+    "lottery": "plw",
+    "actual": "20488",
+    "best_hits": 1,
     "exact_rank": null
   }
 ]
