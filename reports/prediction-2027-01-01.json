@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "created_at": "2027-01-01T10:08:56",
+  "created_at": "2027-01-01T17:56:06",
   "lotteries": {
     "fc3d": {
       "name": "中国福利彩票 3D",
@@ -43,100 +43,100 @@
         "issue_hint": "351",
         "draw_number": "001",
         "machine_number": "689",
-        "test_number": "687",
-        "focus_number": "518"
+        "test_number": "556",
+        "focus_number": "964"
       },
       "candidates": [
         {
           "rank": 1,
           "number": "383",
-          "score": -6.474098,
+          "score": -6.598748,
           "sum": 14,
           "span": 5
         },
         {
           "rank": 2,
           "number": "382",
-          "score": -6.571651,
+          "score": -6.696301,
           "sum": 13,
           "span": 6
         },
         {
           "rank": 3,
           "number": "385",
-          "score": -6.590938,
+          "score": -6.701638,
           "sum": 16,
           "span": 5
         },
         {
           "rank": 4,
+          "number": "923",
+          "score": -6.736001,
+          "sum": 14,
+          "span": 7
+        },
+        {
+          "rank": 5,
           "number": "085",
-          "score": -6.659273,
+          "score": -6.769973,
           "sum": 13,
           "span": 8
         },
         {
-          "rank": 5,
-          "number": "283",
-          "score": -6.710132,
-          "sum": 13,
-          "span": 6
-        },
-        {
           "rank": 6,
           "number": "823",
-          "score": -6.773299,
+          "score": -6.808849,
           "sum": 13,
           "span": 6
         },
         {
           "rank": 7,
-          "number": "923",
-          "score": -6.785681,
-          "sum": 14,
-          "span": 7
+          "number": "283",
+          "score": -6.834782,
+          "sum": 13,
+          "span": 6
         },
         {
           "rank": 8,
-          "number": "083",
-          "score": -6.923871,
-          "sum": 11,
-          "span": 8
-        },
-        {
-          "rank": 9,
           "number": "922",
-          "score": -7.001006,
+          "score": -6.951326,
           "sum": 13,
           "span": 7
         },
         {
-          "rank": 10,
+          "rank": 9,
           "number": "925",
-          "score": -7.026875,
+          "score": -6.963245,
           "sum": 16,
           "span": 7
+        },
+        {
+          "rank": 10,
+          "number": "853",
+          "score": -7.021366,
+          "sum": 16,
+          "span": 5
         }
       ],
       "top3": [
         {
           "rank": 1,
           "number": "383",
-          "score": -6.474098,
+          "score": -6.598748,
           "sum": 14,
           "span": 5
         },
         {
           "rank": 2,
           "number": "382",
-          "score": -6.571651,
+          "score": -6.696301,
           "sum": 13,
           "span": 6
         },
         {
           "rank": 3,
           "number": "385",
-          "score": -6.590938,
+          "score": -6.701638,
           "sum": 16,
           "span": 5
         }
@@ -184,100 +184,100 @@
         "issue_hint": "351",
         "draw_number": "001",
         "machine_number": "689",
-        "test_number": "687",
-        "focus_number": "518"
+        "test_number": "556",
+        "focus_number": "964"
       },
       "candidates": [
         {
           "rank": 1,
           "number": "514",
-          "score": -6.710375,
+          "score": -6.646205,
           "sum": 10,
           "span": 4
         },
         {
           "rank": 2,
           "number": "954",
-          "score": -6.990896,
+          "score": -6.788486,
           "sum": 18,
           "span": 5
         },
         {
           "rank": 3,
           "number": "563",
-          "score": -6.993676,
+          "score": -6.879826,
           "sum": 14,
           "span": 3
         },
         {
           "rank": 4,
           "number": "154",
-          "score": -7.073973,
+          "score": -6.932043,
           "sum": 10,
           "span": 4
         },
         {
           "rank": 5,
-          "number": "574",
-          "score": -7.179625,
-          "sum": 16,
-          "span": 3
-        },
-        {
-          "rank": 6,
-          "number": "516",
-          "score": -7.211672,
-          "sum": 12,
-          "span": 5
-        },
-        {
-          "rank": 7,
           "number": "564",
-          "score": -7.213637,
+          "score": -7.050107,
           "sum": 15,
           "span": 2
         },
         {
-          "rank": 8,
-          "number": "914",
-          "score": -7.223384,
-          "sum": 14,
-          "span": 8
+          "rank": 6,
+          "number": "574",
+          "score": -7.090525,
+          "sum": 16,
+          "span": 3
         },
         {
-          "rank": 9,
+          "rank": 7,
+          "number": "516",
+          "score": -7.097282,
+          "sum": 12,
+          "span": 5
+        },
+        {
+          "rank": 8,
           "number": "254",
-          "score": -7.255662,
+          "score": -7.102932,
           "sum": 11,
           "span": 3
         },
         {
+          "rank": 9,
+          "number": "914",
+          "score": -7.173704,
+          "sum": 14,
+          "span": 8
+        },
+        {
           "rank": 10,
-          "number": "573",
-          "score": -7.264646,
-          "sum": 15,
-          "span": 4
+          "number": "164",
+          "score": -7.184676,
+          "sum": 11,
+          "span": 5
         }
       ],
       "top3": [
         {
           "rank": 1,
           "number": "514",
-          "score": -6.710375,
+          "score": -6.646205,
           "sum": 10,
           "span": 4
         },
         {
           "rank": 2,
           "number": "954",
-          "score": -6.990896,
+          "score": -6.788486,
           "sum": 18,
           "span": 5
         },
         {
           "rank": 3,
           "number": "563",
-          "score": -6.993676,
+          "score": -6.879826,
           "sum": 14,
           "span": 3
         }
@@ -323,101 +323,101 @@
       "pre_draw_signals": {
         "source": "https://www.17500.cn/",
         "issue_hint": "351",
-        "machine_number": "68935",
-        "test_number": "68735",
-        "focus_number": "51800"
+        "machine_number": "68900",
+        "test_number": "55600",
+        "focus_number": "96400"
       },
       "candidates": [
         {
           "rank": 1,
           "number": "55470",
-          "score": -9.610996,
+          "score": -9.285376,
           "sum": 21,
           "span": 7
         },
         {
           "rank": 2,
           "number": "55740",
-          "score": -9.840606,
+          "score": -9.642966,
           "sum": 21,
           "span": 7
         },
         {
           "rank": 3,
           "number": "56370",
-          "score": -9.93431,
+          "score": -9.73874,
           "sum": 21,
           "span": 7
         },
         {
           "rank": 4,
           "number": "95441",
-          "score": -9.941597,
+          "score": -9.790937,
           "sum": 23,
           "span": 8
         },
         {
           "rank": 5,
           "number": "56471",
-          "score": -9.959094,
+          "score": -9.872064,
           "sum": 23,
           "span": 6
         },
         {
           "rank": 6,
           "number": "57540",
-          "score": -10.078395,
+          "score": -9.880755,
           "sum": 21,
           "span": 7
         },
         {
           "rank": 7,
-          "number": "57441",
-          "score": -10.083624,
-          "sum": 21,
+          "number": "56440",
+          "score": -9.957669,
+          "sum": 19,
           "span": 6
         },
         {
           "rank": 8,
-          "number": "51348",
-          "score": -10.087332,
-          "sum": 21,
-          "span": 7
-        },
-        {
-          "rank": 9,
-          "number": "51447",
-          "score": -10.183399,
+          "number": "57441",
+          "score": -10.046274,
           "sum": 21,
           "span": 6
         },
         {
-          "rank": 10,
-          "number": "85341",
-          "score": -10.188484,
+          "rank": 9,
+          "number": "95340",
+          "score": -10.052464,
           "sum": 21,
-          "span": 7
+          "span": 9
+        },
+        {
+          "rank": 10,
+          "number": "95540",
+          "score": -10.12512,
+          "sum": 23,
+          "span": 9
         }
       ],
       "top3": [
         {
-          "rank": 9,
-          "number": "51447",
-          "score": -10.183399,
-          "sum": 21,
-          "span": 6
-        },
-        {
           "rank": 4,
           "number": "95441",
-          "score": -9.941597,
+          "score": -9.790937,
           "sum": 23,
           "span": 8
         },
         {
           "rank": 3,
           "number": "56370",
-          "score": -9.93431,
+          "score": -9.73874,
+          "sum": 21,
+          "span": 7
+        },
+        {
+          "rank": 1,
+          "number": "55470",
+          "score": -9.285376,
           "sum": 21,
           "span": 7
         }
